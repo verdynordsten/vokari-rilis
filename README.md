@@ -1,10 +1,10 @@
 # Vokari untuk Windows
 
-Unduh versi terbaru: [Vokari-Setup.exe](https://github.com/verdynordsten/vokari-rilis/releases/latest/download/Vokari-Setup.exe)
+Unduh versi terbaru di [vokari.id](https://vokari.id/unduh).
 
 1. Jalankan `Vokari-Setup.exe`. Perlu Windows 10 versi 2004 atau lebih baru.
-2. Tempel kode lisensi, unggah CV, lalu pilih bahasa dan level.
+2. Tempel kode lisensi atau pilih Coba gratis, unggah CV, lalu pilih bahasa dan level.
 
-Vokari memperbarui diri sendiri saat tidak dipakai. Sidik SHA-256 setiap versi ada di halaman [Releases](https://github.com/verdynordsten/vokari-rilis/releases).
+Vokari memperbarui diri sendiri saat tidak dipakai. Versi dan sidik SHA-256 terbaru ada di [vokari.id/versi.json](https://vokari.id/versi.json).
 
-Repo ini hanya berisi installer. Vokari memerlukan lisensi yang aktif.
+Cabang `unduh` berisi installer. Folder `ocr` berisi data [Tesseract](https://github.com/tesseract-ocr/tessdata_fast) (lisensi Apache 2.0) untuk membaca teks di layar, yang diunduh aplikasi saat diperlukan.
